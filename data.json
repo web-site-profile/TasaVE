@@ -1,10 +1,10 @@
 {
   "bcv_usd": 950.6469,
   "bcv_eur": 1014.42580052,
-  "usdt_buy": 1123.8,
-  "usdt_sell": 1124.55,
-  "usdt_avg": 1124.17,
-  "last_update": "2027-01-01T11:35:23.807815",
+  "usdt_buy": 1124.43,
+  "usdt_sell": 1123.84,
+  "usdt_avg": 1124.13,
+  "last_update": "2027-01-01T17:57:24.507581",
   "source": "BCV + Binance P2P",
   "error": null
 }
